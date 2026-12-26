@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "feecoords",
+  "version": "1.0.0",
+  "name": "FeeCoords",
+  "description": "Share your coordinates in chat or to several players.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fee.feecoords.FeeCoords"
+    ],
+    "modmenu": [
+      "com.fee.feecoords.ModMenuHook"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": "*"
+  },
+  "icon": "assets/feecoords/icon.png"
+}
